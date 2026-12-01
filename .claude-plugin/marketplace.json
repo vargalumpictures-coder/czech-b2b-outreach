@@ -1,0 +1,8 @@
+{
+  "name": "jouvy-plugins-en",
+  "owner": { "name": "Jouvy" },
+  "description": "Plugins by Jouvy (SwapJob) for doing business in the Czech Republic.",
+  "plugins": [
+    { "name": "czech-b2b-outreach", "source": "./", "description": "Legal B2B outreach to Czech companies (Act 480/2004 Coll., § 96 ECA)." }
+  ]
+}
