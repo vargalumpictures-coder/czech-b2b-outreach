@@ -1,0 +1,10 @@
+{
+  "name": "czech-b2b-outreach",
+  "version": "0.1.0",
+  "description": "Legal B2B outreach to companies in the Czech Republic: call script, consent log and compliant follow-up e-mail under Act 480/2004 Coll. and § 96 of the Electronic Communications Act.",
+  "author": { "name": "Jouvy (SwapJob)", "url": "https://ai-swapjob.com" },
+  "homepage": "https://ai-swapjob.com",
+  "license": "MIT",
+  "keywords": ["sales", "outreach", "czech-republic", "gdpr", "b2b", "cold-email", "telemarketing", "compliance"],
+  "icon": ".claude-plugin/icon.png"
+}
